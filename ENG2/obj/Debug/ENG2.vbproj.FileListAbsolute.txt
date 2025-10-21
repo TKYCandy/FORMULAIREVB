@@ -1,0 +1,11 @@
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\bin\Debug\ENG2.exe.config
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\bin\Debug\ENG2.exe
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\bin\Debug\ENG2.pdb
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\bin\Debug\ENG2.xml
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.vbprojResolveAssemblyReference.cache
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.Form1.resources
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.Resources.resources
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.vbproj.GenerateResource.Cache
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.exe
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.xml
+C:\Users\Mega Soft Tech\OneDrive\Desktop\gestion_quincaillerie\ENG2\ENG2\obj\Debug\ENG2.pdb
